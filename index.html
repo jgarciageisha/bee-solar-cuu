@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bee Solar Cuu | Energía Sostenible</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Montserrat', sans-serif; }
+        
+        /* Degradado personalizado para el fondo principal */
+        .bg-solar-gradient {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+        }
+        
+        /* Efecto de brillo para botones */
+        .glow-amber:hover {
+            box-shadow: 0 0 20px rgba(245, 158, 11, 0.5);
+        }
+
+        .section-fade { transition: all 0.5s ease-in-out; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-amber-500 rounded-lg flex items-center justify-center text-white font-bold">S</div>
+                <span class="text-xl font-bold tracking-tighter text-slate-800">SOLAR<span class="text-amber-500">TECH</span></span>
+            </div>
+            <div class="hidden md:flex gap-8 font-medium text-slate-600">
+                <a href="#inicio" class="hover:text-amber-500 transition">Inicio</a>
+                <a href="#servicios" class="hover:text-amber-500 transition">Servicios</a>
+                <a href="#proyectos" class="hover:text-amber-500 transition">Proyectos</a>
+                <a href="#contacto" class="bg-amber-500 text-white px-5 py-2 rounded-full glow-amber transition">Cotizar</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="relative pt-32 pb-20 lg:pt-48 lg:pb-40 bg-solar-gradient text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 relative z-10 grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="inline-block px-4 py-1 bg-amber-500/20 text-amber-400 rounded-full text-sm font-bold mb-4">
+                    TECNOLOGÍA FOTOVOLTAICA 2024
+                </span>
+                <h1 class="text-5xl lg:text-7xl font-extrabold leading-tight mb-6">
+                    Energía limpia para su <span class="text-amber-500">empresa.</span>
+                </h1>
+                <p class="text-lg text-slate-300 mb-8 max-w-lg">
+                    Reduzca sus costos operativos hasta en un 90% con nuestras soluciones de ingeniería solar de alta eficiencia.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#contacto" class="bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-8 py-4 rounded-xl transition transform hover:scale-105">
+                        Iniciar Proyecto
+                    </a>
+                </div>
+            </div>
+            
+            <div class="relative">
+                <div class="absolute -inset-4 bg-amber-500/20 blur-3xl rounded-full"></div>
+                <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&q=80&w=800" 
+                     alt="Paneles Solares" 
+                     class="relative rounded-2xl shadow-2xl border border-white/10 object-cover w-full h-[400px]">
+            </div>
+        </div>
+    </header>
+
+    <section id="servicios" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Soluciones Integrales</h2>
+                <div class="w-20 h-1.5 bg-amber-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 bg-slate-50 rounded-3xl border border-slate-100 hover:border-amber-500/50 transition group">
+                    <div class="w-14 h-14 bg-blue-900 text-amber-400 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-amber-500 group-hover:text-white transition">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Instalación Industrial</h3>
+                    <p class="text-slate-600">Sistemas de gran escala diseñados para soportar cargas operativas intensas y reducir la huella de carbono.</p>
+                </div>
+
+                <div class="p-8 bg-slate-50 rounded-3xl border border-slate-100 hover:border-amber-500/50 transition group">
+                    <div class="w-14 h-14 bg-blue-900 text-amber-400 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-amber-500 group-hover:text-white transition">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Mantenimiento</h3>
+                    <p class="text-slate-600">Monitoreo 24/7 y limpieza técnica para asegurar que sus paneles rindan al 100% de su capacidad.</p>
+                </div>
+
+                <div class="p-8 bg-slate-50 rounded-3xl border border-slate-100 hover:border-amber-500/50 transition group">
+                    <div class="w-14 h-14 bg-blue-900 text-amber-400 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-amber-500 group-hover:text-white transition">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Consultoría ROI</h3>
+                    <p class="text-slate-600">Análisis financiero detallado para calcular en cuánto tiempo recuperará su inversión inicial.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-24 bg-slate-900 text-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="bg-white text-slate-900 rounded-3xl p-8 lg:p-12 shadow-2xl">
+                <h2 class="text-3xl font-bold mb-8 text-center">Solicite una auditoría energética</h2>
+                <form class="space-y-4">
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <input type="text" placeholder="Nombre" class="w-full p-4 bg-slate-100 rounded-xl focus:ring-2 focus:ring-amber-500 outline-none">
+                        <input type="email" placeholder="Correo Electrónico" class="w-full p-4 bg-slate-100 rounded-xl focus:ring-2 focus:ring-amber-500 outline-none">
+                    </div>
+                    <textarea placeholder="Cuéntenos sobre su proyecto..." rows="4" class="w-full p-4 bg-slate-100 rounded-xl focus:ring-2 focus:ring-amber-500 outline-none"></textarea>
+                    <button class="w-full bg-blue-900 text-white font-bold py-4 rounded-xl hover:bg-amber-500 transition shadow-lg">
+                        Enviar Mensaje
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center text-slate-500 text-sm">
+        <p>© 2024 SolarTech Solutions. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
